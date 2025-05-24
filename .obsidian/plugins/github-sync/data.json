@@ -1,0 +1,7 @@
+{
+  "remoteURL": "git@github.com:micxba/gitops.wiki.git",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": true,
+  "checkStatusOnLoad": true
+}
